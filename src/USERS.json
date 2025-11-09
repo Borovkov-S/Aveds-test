@@ -1,0 +1,20 @@
+[
+    {
+        "id": "g23fd",
+        "login": "IvanPetrov",
+        "password": "petrov123",
+        "name": "Иван Петров"
+    },
+    {
+        "id": "1vdsg2",
+        "login": "MariaSidorova",
+        "password": "sidorova123",
+        "name": "Мария Сидорова"
+    },
+    {
+        "id": "fds43",
+        "login": "AlexKozlov",
+        "password": "kozlov123",
+        "name": "Алексей Козлов"
+    }
+]

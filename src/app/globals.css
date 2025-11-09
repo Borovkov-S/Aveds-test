@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+body {
+    font-family: var(--font-montserrat), sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
